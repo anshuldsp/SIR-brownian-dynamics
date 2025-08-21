@@ -1,0 +1,16 @@
+# Configuration for SIR agent-based simulation
+
+# Simulation domain
+N: 800
+L: 20
+dt: 0.01
+steps: 1000
+
+# Disease parameters
+infection_radius: 0.5
+infection_prob: 1.0
+recovery_time: 200
+
+# Motion
+D: 0.2  # diffusion coefficient
+social_distancing_fraction: 0.75
